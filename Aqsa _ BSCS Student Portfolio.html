@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aqsa | BSCS Student Portfolio</title>
+<style>
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #5b6676;
+  --primary: #1e3a5f;
+  --accent: #2f80ed;
+  --line: #e2e8f0;
+  --hero-text: #ffffff;
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f172a;
+    --card: #1b2538;
+    --text: #e5e9f0;
+    --muted: #9aa7ba;
+    --primary: #0b1b33;
+    --accent: #5aa2ff;
+    --line: #2a3650;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f172a; --card: #1b2538; --text: #e5e9f0; --muted: #9aa7ba;
+  --primary: #0b1b33; --accent: #5aa2ff; --line: #2a3650; color-scheme: dark;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+header { background: var(--primary); color: var(--hero-text); }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; flex-wrap: wrap; gap: 10px; }
+nav .logo { font-weight: 700; font-size: 1.2rem; letter-spacing: .5px; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav a { color: var(--hero-text); text-decoration: none; opacity: .85; font-size: .95rem; }
+nav a:hover { opacity: 1; text-decoration: underline; }
+
+.hero { padding: 60px 0 80px; }
+.hero small { display: block; color: #a9c7f5; margin-bottom: 8px; font-size: 1rem; }
+.hero h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 14px; }
+.hero p { max-width: 560px; color: #dbe6f6; font-size: 1.1rem; }
+.btn {
+  display: inline-block; margin-top: 26px; padding: 12px 26px;
+  background: var(--accent); color: #fff; text-decoration: none;
+  border-radius: 8px; font-weight: 600;
+}
+.btn:hover { filter: brightness(1.1); }
+
+section { padding: 56px 0 8px; }
+h2 { color: var(--primary); font-size: 1.6rem; margin-bottom: 18px; position: relative; padding-bottom: 10px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) h2 { color: var(--text); } }
+:root[data-theme="dark"] h2 { color: var(--text); }
+h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 48px; height: 3px; background: var(--accent); border-radius: 2px; }
+
+.card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: 12px; padding: 24px; margin-bottom: 16px;
+}
+.card h3 { font-size: 1.1rem; margin-bottom: 4px; }
+.card .meta { color: var(--muted); font-size: .92rem; margin-bottom: 8px; }
+.card p { color: var(--text); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.grid .card { margin-bottom: 0; }
+
+.contact a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.contact a:hover { text-decoration: underline; }
+.contact p { margin-bottom: 8px; }
+
+footer { margin-top: 56px; padding: 24px 0; text-align: center; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+
+@media (max-width: 560px) {
+  .hero h1 { font-size: 2rem; }
+  .hero { padding: 40px 0 56px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">Aqsa</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <small>Hello, I’m</small>
+      <h1>Aqsa, a Computer Science student who loves to learn.</h1>
+      <p>I’m a first-semester BSCS student at Air University Islamabad, just beginning my journey into the world of computing, and excited about every step of it.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Hi! I’m Aqsa. I’m currently studying Bachelor of Science in Computer Science at Air University Islamabad. I’m passionate about learning how computers and software work, and I enjoy discovering something new every day. I believe good skills grow from curiosity, patience and practice, and I’m ready to put in all three.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>BS Computer Science</h3>
+      <div class="meta">Air University Islamabad · 1st Semester (ongoing)</div>
+      <p>Building my foundation in computer science and programming.</p>
+    </div>
+    <div class="card">
+      <h3>School &amp; College</h3>
+      <div class="meta">Fazaia Degree College MRF Kamra</div>
+      <p>Completed my schooling and college studies here, where I built the habits and discipline that carry me forward today.</p>
+    </div>
+  </section>
+
+  <section id="interests">
+    <h2>What I Care About</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Learning</h3>
+        <p>Always curious, always asking “how does this work?”</p>
+      </div>
+      <div class="card">
+        <h3>Computer Science</h3>
+        <p>Excited to grow my programming and problem-solving skills.</p>
+      </div>
+      <div class="card">
+        <h3>Growth</h3>
+        <p>Taking one small step at a time and improving every day.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Let’s Connect</h2>
+    <div class="card">
+      <p>I’d love to hear from you. Feel free to reach out anytime.</p>
+      <p><strong>Email:</strong> <a href="mailto:aqsaiqrar68@gmail.com">aqsaiqrar68@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+923075855658">0307 5855658</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Aqsa · Made with HTML &amp; CSS</div>
+</footer>
+
+</body>
+</html>
